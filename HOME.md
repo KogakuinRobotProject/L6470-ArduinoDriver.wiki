@@ -5,11 +5,11 @@
 * 抽象化メソッド 
   * [L6470(byte)](./L6470(byte)) 
   * [byte Begin(void)](./byte-begin(void)) 
-  * [bool isBusy(void)]() 
+  * [bool isBusy(void)](./bool-isBusy(void)) 
 
 * IC制御メソッド
-  * [void Nop(void)]()
-  * [void Run(byte,unsigned long)]()
+  * [void Nop(void)](void-Nop(void))
+  * [void Run(byte,unsigned long)](void-Run(byte,unsigned-long))
   * [void StepClock(byte)]()
   * [void Move(byte,unsigned long)]()
   * [void GoTo(unsigned long)]()
