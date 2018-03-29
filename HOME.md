@@ -3,7 +3,7 @@
 以下のメソッドを持ちます。
 
 * 抽象化メソッド 
-  * [L6470(byte)]() 
+  * [L6470(byte)](./L6470(byte)) 
   * [void Begin(void)]() 
   * [bool isBusy(void)]() 
 
