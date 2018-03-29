@@ -4,7 +4,7 @@
 
 * 抽象化メソッド 
   * [L6470(byte)](./L6470(byte)) 
-  * [byte Begin(void)](./byte begin(void)) 
+  * [byte Begin(void)](./byte-begin(void)) 
   * [bool isBusy(void)]() 
 
 * IC制御メソッド
