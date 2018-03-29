@@ -1,4 +1,4 @@
-# byte begin(void)
+# byte L6470::begin(void)
 
 戻り値
 　正常に終了した場合、L6470_OKが返されます。
